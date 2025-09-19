@@ -1,0 +1,4 @@
+- I've provided answers (answer.md) in each directory
+- The weather-service is functioning with a mocked api
+  - Node version is 20.17, Install via `pnpm i` and rund via `./bin/run.sh`
+- Not perfectly happy with my codebase but I haven't had too much time to spend this week. Hope this is enough.

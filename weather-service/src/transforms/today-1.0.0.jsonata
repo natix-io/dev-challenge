@@ -1,0 +1,9 @@
+{
+  'max': $max(result.$number($replace(temperature, '°C', ''))),
+  'min': $min(result.$number($replace(temperature, '°C', ''))),
+  'hourly': result.{
+    'hour': hour,
+    'temperature': $number($replace(temperature, '°C', '')),
+    'condition': condition
+  }
+}
